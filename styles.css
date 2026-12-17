@@ -1,0 +1,32 @@
+:root {
+    --bg-obsidian: #000000;
+    --bg-elevated: #050507;
+    --bg-card-dark: #111216;
+    --accent-blue: #0071e3;
+    --accent-blue-hover: #0077ed;
+}
+html {
+    scroll-behavior: smooth;
+    background-color: #000000;
+    color: #f5f5f7;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif;
+    letter-spacing: -0.011em;
+}
+body {
+    background-color: #000000;
+    color: #f5f5f7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+.hsh-glass-nav {
+    background: rgba(0, 0, 0, 0.92);
+    backdrop-filter: saturate(180%) blur(22px);
+    -webkit-backdrop-filter: saturate(180%) blur(22px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.hairline-dark {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
