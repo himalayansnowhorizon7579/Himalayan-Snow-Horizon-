@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Himalayan Snow Horizon — 60 curated high-altitude treks, Char Dham Yatras, valleys, and auto-seasonal fixed batches across Uttarakhand and Himachal Pradesh, coordinated from Dehradun by Sanoj Rana.">
+    <title>Himalayan Snow Horizon — Beyond the Snowline</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        window.WHATSAPP_NUMBER = "917579264714";
+        window.FOUNDER_NAME = "Sanoj Rana";
+
+        window.buildWaWebUrl = function (message) {
+            return "https://wa.me/" + window.WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+        };
+
+        window.openWhatsAppDirect = function (message) {
+            var text = String(message || ("Hello " + window.FOUNDER_NAME + ", I would like to inquire about Himalayan Snow Horizon treks."));
+            var webUrl = window.buildWaWebUrl(text);
+            var appDeepLink = "whatsapp://send?phone=" + window.WHATSAPP_NUMBER + "&text=" + encodeURIComponent(text);
+            var isMobile = /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || "");
+
+            if (isMobile) {
+                try { window.location.href = appDeepLink; } catch (_) {}
+                setTimeout(function () {
+                    try {
+                        if (window.top && window.top !== window) window.top.location.href = webUrl;
+                        else window.location.href = webUrl;
+                    } catch (_) {
+                        window.location.href = webUrl;
+                    }
+                }, 420);
+                return false;
+            }
+            var popup = window.open(webUrl, "_blank", "noopener,noreferrer");
+            if (!popup || popup.closed || typeof popup.closed === "undefined") {
+                window.location.href = webUrl;
+            }
+            return false;
+        };
+
+        window.handleLogoFallback = function (img) {
+            if (!img) return;
+            img.onerror = null;
+            var parent = img.parentElement;
+            if (parent) parent.innerHTML = '<i class="fa-solid fa-mountain-sun text-[#2997ff] text-sm"></i>';
+        };
+
+        window.handleFounderFallback = function (img) {
+            if (!img) return;
+            img.onerror = null;
+            var wrap = document.createElement("div");
+            wrap.className = "w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#181a20] text-white border border-white/15 flex items-center justify-center font-bold text-lg shrink-0";
+            wrap.textContent = "SR";
+            img.replaceWith(wrap);
+        };
+    </script>
+</head>
+<body class="bg-black text-[#f5f5f7] selection:bg-[#0071e3] selection:text-white">
+
+    <!-- Top Navigation Bar & Vertical Menu Drawer -->
+    <header class="fixed top-0 inset-x-0 z-40 hsh-glass-nav">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2">
+            <a href="#top" class="flex items-center gap-2 min-w-0 flex-1 group">
+                <div class="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-[#16181d] flex items-center justify-center overflow-hidden border border-white/15 shrink-0">
+                    <img src="1000586637.png" alt="Himalayan Snow Horizon Logo" onerror="handleLogoFallback(this)" class="w-full h-full object-contain p-0.5">
+                </div>
+                <span class="text-[11.5px] min-[375px]:text-[13px] sm:text-base font-semibold tracking-tight text-white truncate group-hover:text-[#2997ff] transition">
+                    Himalayan Snow Horizon
+                </span>
+            </a>
+
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <a id="nav-wa-btn"
+                   href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20inquire%20about%20Himalayan%20Snow%20Horizon%20treks."
+                   target="_top" rel="noopener noreferrer"
+                   data-wa-message="Hello Sanoj Rana, I would like to inquire about Himalayan Snow Horizon treks."
+                   onclick="return openWhatsAppDirect(this.dataset.waMessage)"
+                   class="bg-[#0071e3] hover:bg-[#0077ed] text-white text-[11px] sm:text-sm font-medium px-3 sm:px-4 py-1.5 sm:py-2 rounded-full transition inline-flex items-center gap-1 sm:gap-1.5 shrink-0">
+                    <i class="fa-brands fa-whatsapp text-xs sm:text-sm"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <button id="menu-toggle-btn" type="button" aria-label="Toggle vertical navigation menu" aria-expanded="false"
+                        class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/[0.08] hover:bg-white/[0.15] border border-white/10 flex items-center justify-center text-white transition shrink-0">
+                    <i id="menu-toggle-icon" class="fa-solid fa-bars text-xs"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Straight Vertical Navigation Drawer -->
+        <div id="straight-vertical-menu" class="hidden bg-black/95 backdrop-blur-2xl border-t border-white/10 px-4 sm:px-6 lg:px-8 pt-2 pb-6 max-h-[calc(100vh-3.5rem)] overflow-y-auto shadow-2xl">
+            <nav aria-label="Primary vertical navigation" class="max-w-7xl mx-auto flex flex-col divide-y divide-white/[0.06] text-[15px] sm:text-base font-medium text-[#f5f5f7]">
+                <a href="#top" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Home &mdash; Beyond the Snowline</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#destinations" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>60 Destinations (36 UK &bull; 24 HP)</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#camps" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Summit &amp; Valley Gallery</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#batches" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Upcoming 5 Fixed Batches</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#reviews" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Trekker Reviews &amp; Ratings</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#logistics" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Precision Logistics &amp; Standards</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#checklist" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Interactive Gear Checklist</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#callback-section" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Plan Trek / Inquiry Form</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#founder-card" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>Founder &mdash; Sanoj Rana</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+                <a href="#faqs" class="vertical-menu-link py-3.5 hover:text-[#2997ff] transition flex items-center justify-between"><span>FAQs &amp; Policies</span><i class="fa-solid fa-chevron-right text-[10px] text-[#6e6e73]"></i></a>
+            </nav>
+
+            <div class="max-w-7xl mx-auto grid grid-cols-2 gap-3 mt-5 pt-4 border-t border-white/10">
+                <a href="tel:+917579264714" class="bg-[#232428] hover:bg-[#2c2e33] active:scale-[0.98] text-white border border-white/10 text-xs sm:text-sm font-semibold py-3.5 px-4 rounded-full text-center transition leading-tight flex flex-col items-center justify-center shadow-md">
+                    <span>Call +91</span><span>7579264714</span>
+                </a>
+                <a href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20inquire%20about%20Himalayan%20Snow%20Horizon%20treks."
+                   target="_top" rel="noopener noreferrer"
+                   data-wa-message="Hello Sanoj Rana, I would like to inquire about Himalayan Snow Horizon treks."
+                   onclick="return openWhatsAppDirect(this.dataset.waMessage)"
+                   class="bg-[#25D366] hover:bg-[#20bd5a] active:scale-[0.98] text-black text-xs sm:text-sm font-semibold py-3.5 px-4 rounded-full text-center transition flex items-center justify-center shadow-md">
+                    <span>Chat on WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="top" class="relative min-h-[94vh] flex flex-col justify-between overflow-hidden bg-black pt-24 sm:pt-28 pb-12 px-4 sm:px-6 lg:px-8">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1920&q=85" alt="Starry night sky above snow-covered Himalayan mountain ridge" class="pointer-events-none absolute inset-0 w-full h-full object-cover object-center opacity-75">
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/80 via-black/45 to-black"></div>
+        <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.08)_0%,rgba(0,0,0,0.9)_100%)]"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto text-center my-auto py-10">
+            <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] text-[#2997ff] mb-5">UTTARAKHAND (36) &amp; HIMACHAL PRADESH (24) &bull; 60 ROUTES</p>
+            <h1 class="text-[42px] sm:text-7xl md:text-[84px] font-bold tracking-[-0.03em] text-white leading-[1.04]">Beyond the Snowline.</h1>
+            <p class="mt-6 text-lg sm:text-2xl font-normal text-[#d1d1d6] max-w-2xl mx-auto leading-relaxed tracking-[-0.015em]">Mountain expeditions, Char Dham Yatras &amp; scenic tours across Uttarakhand and Himachal Pradesh, anchored from Dehradun.</p>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
+                <a href="#destinations" class="w-full sm:w-auto min-w-[240px] bg-[#0071e3] hover:bg-[#0077ed] text-white font-medium text-sm sm:text-base px-8 py-3.5 rounded-full transition text-center">Explore 60 Expeditions</a>
+                <a id="hero-wa-link" href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20connect%20about%20Himalayan%20Snow%20Horizon%20expeditions." target="_top" rel="noopener noreferrer"
+                   data-wa-message="Hello Sanoj Rana, I would like to connect about Himalayan Snow Horizon expeditions." onclick="return openWhatsAppDirect(this.dataset.waMessage)"
+                   class="text-[#2997ff] hover:underline font-medium text-sm sm:text-base transition inline-flex items-center gap-1.5 py-2">
+                    <span>Connect on WhatsApp</span><span aria-hidden="true">&rsaquo;</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl w-full mx-auto pt-8 border-t border-white/15">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-y-7 gap-x-4 text-center">
+                <div><div class="text-3xl sm:text-4xl font-semibold text-white tracking-tight">60</div><div class="text-xs sm:text-sm text-[#86868b] mt-1">Curated Destinations</div></div>
+                <div><div class="text-3xl sm:text-4xl font-semibold text-white tracking-tight">36 / 24</div><div class="text-xs sm:text-sm text-[#86868b] mt-1">Uttarakhand &amp; Himachal</div></div>
+                <div><div class="text-3xl sm:text-4xl font-semibold text-white tracking-tight">19,553 ft</div><div class="text-xs sm:text-sm text-[#86868b] mt-1">Highest Summit</div></div>
+                <a href="#reviews" id="hero-rating-slot" class="block group cursor-pointer transition" aria-live="polite">
+                    <div id="hero-rating-value" class="text-3xl sm:text-4xl font-semibold text-white tracking-tight"></div>
+                    <div id="hero-rating-label" class="text-xs sm:text-sm text-[#86868b] mt-1"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 60 Mountain Destinations -->
+    <section id="destinations" class="bg-[#050507] text-[#f5f5f7] py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-8">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">UTTARAKHAND (36) &amp; HIMACHAL PRADESH (24)</span>
+                <h2 class="text-4xl sm:text-6xl font-bold tracking-[-0.025em] text-white leading-[1.06]">60 Mountain Destinations. <span class="text-[#86868b]">Slide left or right.</span></h2>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <div class="flex items-center gap-2.5">
+                    <span id="result-counter" class="text-xs sm:text-sm font-medium text-white bg-[#111216] hairline-dark px-4 py-2 rounded-full">Showing 60 of 60</span>
+                    <button id="carousel-prev" type="button" aria-label="Slide destinations left" class="w-10 h-10 rounded-full bg-[#111216] hover:bg-white/[0.12] hairline-dark text-white flex items-center justify-center disabled:opacity-30 transition"><i class="fa-solid fa-arrow-left text-xs"></i></button>
+                    <button id="carousel-next" type="button" aria-label="Slide destinations right" class="w-10 h-10 rounded-full bg-[#111216] hover:bg-white/[0.12] hairline-dark text-white flex items-center justify-center disabled:opacity-30 transition"><i class="fa-solid fa-arrow-right text-xs"></i></button>
+                </div>
+                <button id="view-mode-toggle" type="button" class="bg-[#111216] hover:bg-white/[0.12] text-white hairline-dark text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition inline-flex items-center gap-2">
+                    <i id="view-mode-icon" class="fa-solid fa-grip text-xs text-[#2997ff]"></i><span id="view-mode-label">View All Grid</span>
+                </button>
+            </div>
+
+            <div class="space-y-4 mb-8">
+                <div class="flex overflow-x-auto no-scrollbar bg-[#111216] hairline-dark p-1 rounded-full max-w-xl" role="tablist">
+                    <button type="button" data-region="all" class="region-tab active shrink-0 bg-[#0071e3] text-white font-semibold text-xs sm:text-sm px-5 py-2 rounded-full transition">All (60)</button>
+                    <button type="button" data-region="uttarakhand" class="region-tab shrink-0 text-[#a1a1a6] hover:text-white font-medium text-xs sm:text-sm px-5 py-2 rounded-full transition">Uttarakhand (36)</button>
+                    <button type="button" data-region="himachal" class="region-tab shrink-0 text-[#a1a1a6] hover:text-white font-medium text-xs sm:text-sm px-5 py-2 rounded-full transition">Himachal Pradesh (24)</button>
+                </div>
+                <div class="relative max-w-xl">
+                    <i class="fa-solid fa-magnifying-glass text-[#86868b] text-xs absolute left-4 top-1/2 -translate-y-1/2"></i>
+                    <input id="trek-search" type="text" placeholder="Search Kedarkantha, Kedarnath, Manali, Kasol, Spiti..." class="w-full bg-[#111216] text-white placeholder-[#86868b] text-xs sm:text-sm pl-10 pr-10 py-3 rounded-full hairline-dark focus:outline-none focus:border-[#0071e3]">
+                    <button id="clear-search" type="button" aria-label="Clear search" class="hidden text-[#86868b] hover:text-white text-xs absolute right-3.5 top-1/2 -translate-y-1/2 p-1"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <button type="button" data-season="All Seasons" class="season-pill active shrink-0 bg-white text-black font-semibold text-xs sm:text-sm px-4 py-2 rounded-full transition">All Seasons</button>
+                    <button type="button" data-season="Winter" class="season-pill shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-4 py-2 rounded-full transition">Winter</button>
+                    <button type="button" data-season="Spring" class="season-pill shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-4 py-2 rounded-full transition">Spring</button>
+                    <button type="button" data-season="Summer" class="season-pill shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-4 py-2 rounded-full transition">Summer</button>
+                    <button type="button" data-season="Monsoon" class="season-pill shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-4 py-2 rounded-full transition">Monsoon</button>
+                    <button type="button" data-season="Autumn" class="season-pill shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-4 py-2 rounded-full transition">Autumn</button>
+                </div>
+                <div id="carousel-progress-track" class="w-44 sm:w-64 h-1 bg-white/10 rounded-full overflow-hidden">
+                    <div id="carousel-progress" class="h-full bg-[#0071e3] rounded-full transition-all duration-200" style="width: 12%;"></div>
+                </div>
+            </div>
+
+            <div id="destinations-carousel" class="flex gap-6 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-4 scroll-smooth"></div>
+            <div id="no-results-box" class="hidden bg-[#111216] rounded-[26px] p-12 text-center hairline-dark mt-4">
+                <i class="fa-solid fa-mountain text-3xl text-[#2997ff] mb-3"></i>
+                <h3 class="text-lg font-semibold text-white">No matching destinations found</h3>
+                <p class="text-sm text-[#86868b] mt-1 mb-6">Reset your state, season, or search filter to browse all 60 routes.</p>
+                <button type="button" onclick="resetAllFilters()" class="bg-[#0071e3] hover:bg-[#0077ed] text-white text-xs sm:text-sm font-medium px-6 py-2.5 rounded-full transition">Reset All Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Altitude Camps & Valleys -->
+    <section id="camps" class="bg-black text-white py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-10">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">SUMMIT &amp; TRAIL FRAMES</span>
+                <h2 class="text-4xl sm:text-6xl font-bold tracking-[-0.025em] text-white leading-[1.06]">High-Altitude Camps &amp; Valleys.</h2>
+                <p class="mt-3 text-base sm:text-lg text-[#86868b]">Uttarakhand &amp; Himachal Pradesh Trail Glimpses</p>
+            </div>
+            <div class="space-y-5">
+                <div class="relative h-80 sm:h-[450px] rounded-[28px] overflow-hidden hairline-dark bg-[#111216] group">
+                    <img src="1.jpg" alt="Kedarkantha Summit Camp" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1400&q=85';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent"></div>
+                    <div class="absolute bottom-6 sm:bottom-8 inset-x-6 sm:inset-x-8 flex items-end justify-between gap-4">
+                        <div><div class="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#2997ff] mb-1.5">UTTARAKHAND &bull; WINTER</div><h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-white leading-tight">Kedarkantha Summit Camp &bull; 12,500 ft</h3></div>
+                        <button type="button" onclick="openItineraryModal('uk-01')" class="shrink-0 bg-white/15 hover:bg-white/25 backdrop-blur-md text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full border border-white/20 transition">View Trek &rsaquo;</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 sm:gap-5">
+                    <div onclick="openItineraryModal('uk-02')" class="relative h-56 sm:h-72 rounded-[26px] overflow-hidden hairline-dark bg-[#111216] group cursor-pointer">
+                        <img src="2.jpg" alt="Kedarnath Dham" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=85';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-5 sm:bottom-6 inset-x-5 sm:inset-x-6"><h3 class="text-base sm:text-2xl font-bold tracking-tight text-white leading-snug">Kedarnath Dham</h3></div>
+                    </div>
+                    <div onclick="openItineraryModal('hp-01')" class="relative h-56 sm:h-72 rounded-[26px] overflow-hidden hairline-dark bg-[#111216] group cursor-pointer">
+                        <img src="37.jpg" alt="Manali & Solang Valley" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=85';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+                        <div class="absolute bottom-5 sm:bottom-6 inset-x-5 sm:inset-x-6"><h3 class="text-base sm:text-2xl font-bold tracking-tight text-white leading-snug">Manali &amp; Solang Valley</h3></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auto-Seasonal Upcoming Fixed Batches -->
+    <section id="batches" class="bg-[#050507] text-white py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-6">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2">LIVE SEASONAL SCHEDULE &bull; AUTO-UPDATED</span>
+                <h2 class="text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-white leading-[1.08]">Upcoming Fixed Batches.</h2>
+                <p class="mt-2.5 text-sm sm:text-base text-[#86868b] max-w-2xl">Automatically updated departures for the active Himalayan season from Dehradun Railway Station with certified mountain leaders and full permit logistics.</p>
+            </div>
+            <div class="mb-7 space-y-4">
+                <div class="inline-flex items-center gap-2 bg-[#0b1f33] border border-[#2997ff]/30 text-[#2997ff] text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span id="auto-season-badge-text">Auto Season: Winter</span>
+                </div>
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist">
+                    <button type="button" data-batch-season="Winter" class="batch-season-tab shrink-0 bg-[#0071e3] text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition shadow-sm active:scale-95">Winter</button>
+                    <button type="button" data-batch-season="Spring" class="batch-season-tab shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition active:scale-95">Spring</button>
+                    <button type="button" data-batch-season="Summer" class="batch-season-tab shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition active:scale-95">Summer</button>
+                    <button type="button" data-batch-season="Monsoon" class="batch-season-tab shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition active:scale-95">Monsoon</button>
+                    <button type="button" data-batch-season="Autumn" class="batch-season-tab shrink-0 bg-[#111216] text-[#d1d1d6] hover:text-white hairline-dark font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition active:scale-95">Autumn</button>
+                </div>
+            </div>
+            <div id="fixed-batches-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </div>
+    </section>
+
+    <!-- Trekker Reviews & Ratings -->
+    <section id="reviews" class="bg-black text-white py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">VERIFIED TREKKER FEEDBACK</span>
+                <h2 class="text-4xl sm:text-6xl font-bold tracking-[-0.025em] text-white leading-[1.06]">Trekker Reviews &amp; Ratings.</h2>
+                <div id="live-rating-pill-wrap" class="hidden mt-4"><span id="live-rating-pill" class="inline-flex items-center gap-2 bg-[#111216] hairline-dark text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-full"></span></div>
+                <p id="review-summary-line" class="mt-3.5 text-sm sm:text-base text-[#86868b]">Be the first trekker to share your verified trail experience below.</p>
+            </div>
+            <div id="top-reviews-wrapper" class="hidden mb-8 space-y-4">
+                <div class="flex items-center justify-between gap-2"><h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#2997ff]">Top 3 Highest-Rated Reviews</h3><span id="top-reviews-meta" class="text-xs text-[#86868b]"></span></div>
+                <div id="top-reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+            </div>
+            <div id="more-reviews-box" class="hidden mb-10 bg-[#0a0a0c] hairline-dark rounded-[26px] p-5 sm:p-7">
+                <div class="flex items-center justify-between gap-3 pb-3.5 mb-4 border-b border-white/10"><h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#d1d1d6]">Additional Verified Trail Dispatches</h3><span id="more-reviews-meta" class="text-xs text-[#86868b]"></span></div>
+                <div id="more-reviews-list" class="space-y-4 max-h-96 overflow-y-auto pr-1"></div>
+            </div>
+            <div class="bg-[#111216] hairline-dark rounded-[26px] p-6 sm:p-9">
+                <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-1.5">Share Your Trail Experience</h3>
+                <p class="text-xs sm:text-sm text-[#86868b] mb-7">Ratings and comments sync publicly in real time across every visitor device via Firestore.</p>
+                <form id="review-form" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label for="rev-name" class="block text-xs font-semibold uppercase tracking-wider text-[#86868b] mb-2">YOUR NAME *</label><input id="rev-name" type="text" required placeholder="e.g. Rohit Negi" class="w-full bg-[#181a20] text-white placeholder-[#6e6e73] text-sm px-4 py-3.5 rounded-2xl border border-white/10 focus:outline-none focus:border-[#0071e3]"></div>
+                        <div><label for="rev-from" class="block text-xs font-semibold uppercase tracking-wider text-[#86868b] mb-2">CITY / LOCATION *</label><input id="rev-from" type="text" required placeholder="e.g. Dehradun, Delhi NCR" class="w-full bg-[#181a20] text-white placeholder-[#6e6e73] text-sm px-4 py-3.5 rounded-2xl border border-white/10 focus:outline-none focus:border-[#0071e3]"></div>
+                    </div>
+                    <div><label for="rev-rating" class="block text-xs font-semibold uppercase tracking-wider text-[#86868b] mb-2">STAR RATING *</label>
+                        <select id="rev-rating" style="color-scheme: dark;" class="w-full bg-[#181a20] text-white text-sm px-4 py-3.5 rounded-2xl border border-white/10 focus:outline-none focus:border-[#0071e3]">
+                            <option value="5">5 Stars — Unforgettable Trek</option><option value="4">4 Stars — Great Expedition</option><option value="3">3 Stars — Good Experience</option><option value="2">2 Stars — Needs Improvement</option><option value="1">1 Star — Below Expectations</option>
+                        </select>
+                    </div>
+                    <div><label for="rev-comment" class="block text-xs font-semibold uppercase tracking-wider text-[#86868b] mb-2">YOUR COMMENT *</label><textarea id="rev-comment" rows="4" required placeholder="How was the trail, camp setup, guide support, and overall experience?" class="w-full bg-[#181a20] text-white placeholder-[#6e6e73] text-sm px-4 py-3.5 rounded-2xl border border-white/10 focus:outline-none focus:border-[#0071e3]"></textarea></div>
+                    <button id="rev-submit-btn" type="submit" class="w-full bg-[#0071e3] hover:bg-[#0077ed] text-white font-medium text-sm sm:text-base py-3.5 px-6 rounded-full transition">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Precision Logistics -->
+    <section id="logistics" class="bg-[#050507] text-white py-20 sm:py-24 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-[#111216] hairline-dark rounded-[26px] p-7 sm:p-9">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">FIELD CRAFT &amp; OPERATIONS</span>
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-6">Precision Logistics.</h2>
+                <ul class="space-y-4 text-sm sm:text-base text-[#d1d1d6]">
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Dehradun Railway Station reporting and direct trail dispatch coordination.</span></li>
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Local Pahadi mountain leaders, certified guides, and high-altitude support crew.</span></li>
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Twice-daily SpO2 monitoring, emergency oxygen cylinders, and first-aid kits.</span></li>
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>4-season alpine tents, -10°C sleeping bags, microspikes, and hygienic camp kitchens.</span></li>
+                </ul>
+            </div>
+            <div class="bg-[#111216] hairline-dark rounded-[26px] p-7 sm:p-9">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">TRANSPARENT EXPEDITION STANDARDS</span>
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-6">Clear Planning Before You Pack.</h2>
+                <ul class="space-y-4 text-sm sm:text-base text-[#d1d1d6]">
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Certified guides, base stays, nutritious meals, forest permits, and camp gear included.</span></li>
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Personal trekking layers, trek insurance, and unscheduled transit excluded.</span></li>
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Beginner-friendly to technical routes with live weather-adaptive summit calls.</span></li>
+                    <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-[#2997ff] mt-2.5 shrink-0"></span><span>Direct WhatsApp confirmation with Founder Sanoj Rana and published policies.</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- White-Mode Interactive Gear Checklist -->
+    <section id="checklist" class="bg-[#f5f5f7] text-[#1d1d1f] py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t border-black/10">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
+                <div><span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#0071e3] block mb-1.5">TRAIL PREPARATION</span><h2 class="text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-[#1d1d1f] leading-[1.08]">Interactive Gear Checklist.</h2><p class="mt-1.5 text-xs sm:text-sm text-[#6e6e73] max-w-2xl">Tap each essential item as you pack for Uttarakhand and Himachal Pradesh expeditions.</p></div>
+                <div class="flex items-center gap-2.5 self-start sm:self-auto"><span id="checklist-progress" class="text-xs font-semibold text-[#1d1d1f] bg-white border border-black/10 px-3.5 py-1.5 rounded-full shadow-sm">0 / 16 Packed</span><button id="reset-checklist-btn" type="button" class="text-xs font-medium text-[#0071e3] hover:underline px-2 py-1.5">Reset</button></div>
+            </div>
+            <div class="w-full h-1.5 bg-black/10 rounded-full overflow-hidden mb-5"><div id="checklist-progress-bar" class="h-full bg-[#0071e3] rounded-full transition-all duration-300" style="width: 0%;"></div></div>
+            <div id="gear-checklist-groups" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+        </div>
+    </section>
+
+    <!-- Plan Your Trek + Enquiry Form + Founder Card -->
+    <section id="enquiry" class="bg-[#050507] text-white py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-4xl mx-auto space-y-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">START YOUR JOURNEY</span>
+                <h2 class="text-4xl sm:text-6xl font-bold tracking-[-0.025em] text-white leading-[1.06]">Plan Your Himalayan Trek Today.</h2>
+                <p class="mt-3.5 text-base sm:text-lg text-[#86868b]">Request your Itinerary PDF directly on WhatsApp from Founder Sanoj Rana.</p>
+            </div>
+            <div id="callback-section" class="bg-white text-[#1d1d1f] rounded-[26px] p-6 sm:p-9 border border-black/10 shadow-xl">
+                <h3 class="text-2xl sm:text-3xl font-bold text-[#1d1d1f] tracking-tight">Itinerary PDF &amp; WhatsApp Callback</h3>
+                <p class="text-xs sm:text-sm text-[#6e6e73] mt-1 mb-6">Fill in your details below and send directly to Sanoj Rana on WhatsApp.</p>
+                <form id="callback-form" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label for="cb-name" class="block text-xs font-semibold uppercase tracking-wider text-[#6e6e73] mb-1.5">FULL NAME *</label><input id="cb-name" type="text" required placeholder="e.g. Aarav Verma" class="w-full bg-[#f5f5f7] text-[#1d1d1f] placeholder-[#86868b] text-sm px-4 py-3.5 rounded-2xl border border-black/10 focus:outline-none focus:border-[#0071e3]"></div>
+                        <div><label for="cb-phone" class="block text-xs font-semibold uppercase tracking-wider text-[#6e6e73] mb-1.5">WHATSAPP NUMBER *</label><input id="cb-phone" type="tel" required placeholder="e.g. +91 9876543210" class="w-full bg-[#f5f5f7] text-[#1d1d1f] placeholder-[#86868b] text-sm px-4 py-3.5 rounded-2xl border border-black/10 focus:outline-none focus:border-[#0071e3]"></div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div><label for="cb-trek" class="block text-xs font-semibold uppercase tracking-wider text-[#6e6e73] mb-1.5">PREFERRED DESTINATION *</label><select id="cb-trek" style="color-scheme: light;" class="w-full bg-[#f5f5f7] text-[#1d1d1f] text-sm px-4 py-3.5 rounded-2xl border border-black/10 focus:outline-none focus:border-[#0071e3]"></select></div>
+                        <div><label for="cb-month" class="block text-xs font-semibold uppercase tracking-wider text-[#6e6e73] mb-1.5">PREFERRED SEASON</label>
+                            <select id="cb-month" style="color-scheme: light;" class="w-full bg-[#f5f5f7] text-[#1d1d1f] text-sm px-4 py-3.5 rounded-2xl border border-black/10 focus:outline-none focus:border-[#0071e3]">
+                                <option value="Winter">Winter (Nov – Feb)</option><option value="Spring">Spring (Mar – Apr)</option><option value="Summer">Summer (May – Jun)</option><option value="Monsoon">Monsoon (Jul – Aug)</option><option value="Autumn">Autumn (Sep – Oct)</option><option value="Custom Group Dates">Custom Group Dates</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div><label for="cb-trekkers" class="block text-xs font-semibold uppercase tracking-wider text-[#6e6e73] mb-1.5">GROUP SIZE (TREKKERS)</label><input id="cb-trekkers" type="number" min="1" max="100" value="2" class="w-full bg-[#f5f5f7] text-[#1d1d1f] text-sm px-4 py-3.5 rounded-2xl border border-black/10 focus:outline-none focus:border-[#0071e3]"></div>
+                    <div><label for="cb-notes" class="block text-xs font-semibold uppercase tracking-wider text-[#6e6e73] mb-1.5">SPECIAL QUESTIONS / PICKUP CITY</label><textarea id="cb-notes" rows="3" placeholder="Tell us if you need Dehradun Railway Station pickup, rental gear, or custom dates..." class="w-full bg-[#f5f5f7] text-[#1d1d1f] placeholder-[#86868b] text-sm px-4 py-3.5 rounded-2xl border border-black/10 focus:outline-none focus:border-[#0071e3]"></textarea></div>
+                    <button type="submit" class="w-full bg-[#0071e3] hover:bg-[#0077ed] text-white font-medium text-sm sm:text-base py-4 px-6 rounded-full transition flex items-center justify-center gap-2.5"><i class="fa-brands fa-whatsapp text-base"></i><span>Send Enquiry &amp; Request PDF on WhatsApp</span></button>
+                </form>
+            </div>
+            <div id="founder-card" class="max-w-3xl mx-auto bg-[#111216] hairline-dark rounded-[22px] p-4 sm:p-6">
+                <div class="flex items-center gap-3.5 sm:gap-4 mb-4">
+                    <img src="1000475773.png" alt="Sanoj Rana — Founder, Himalayan Snow Horizon" onerror="handleFounderFallback(this)" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl object-cover bg-[#181a20] border border-white/15 shrink-0">
+                    <div class="min-w-0">
+                        <div class="flex flex-wrap items-baseline gap-2"><span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#2997ff]">FOUNDER</span><h3 class="text-lg sm:text-xl font-bold text-white">Sanoj Rana &mdash; Founder, Himalayan Snow Horizon</h3></div>
+                        <p class="text-xs text-[#86868b] leading-relaxed mt-0.5">Handcrafted mountain expeditions across Uttarakhand &amp; Himachal Pradesh, anchored from Dehradun.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+                    <a href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20connect%20with%20Himalayan%20Snow%20Horizon." target="_top" rel="noopener noreferrer" data-wa-message="Hello Sanoj Rana, I would like to connect with Himalayan Snow Horizon." onclick="return openWhatsAppDirect(this.dataset.waMessage)" class="w-full inline-flex items-center justify-center gap-1.5 bg-[#0071e3] hover:bg-[#0077ed] text-white font-medium px-4 py-2.5 rounded-full transition"><i class="fa-brands fa-whatsapp text-sm"></i><span>+91 7579264714</span></a>
+                    <a href="mailto:himalayansnowhorizon2026@gmail.com" class="w-full inline-flex items-center justify-center gap-1.5 bg-white/[0.04] hover:bg-white/[0.08] text-[#d1d1d6] border border-white/10 px-3.5 py-2.5 rounded-full transition break-all"><i class="fa-regular fa-envelope text-[#2997ff] text-xs shrink-0"></i><span>himalayansnowhorizon2026@gmail.com</span></a>
+                    <div class="w-full inline-flex items-center justify-center gap-1.5 bg-white/[0.04] text-[#d1d1d6] border border-white/10 px-3.5 py-2.5 rounded-full"><i class="fa-solid fa-location-dot text-[#2997ff] text-xs shrink-0"></i><span>Dehradun Railway Station Base</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section id="faqs" class="bg-black text-white py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10"><span class="text-xs font-semibold uppercase tracking-[0.18em] text-[#2997ff] block mb-2.5">FREQUENTLY ASKED QUESTIONS</span><h2 class="text-4xl sm:text-6xl font-bold tracking-[-0.025em] text-white leading-[1.06]">Answers Across Every Category.</h2></div>
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-8" role="tablist">
+                <button type="button" data-faqcat="all" class="faq-tab active bg-[#0071e3] text-white font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full transition">All</button>
+                <button type="button" data-faqcat="booking-pickup" class="faq-tab text-[#86868b] hover:text-white font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full bg-[#111216] hairline-dark transition">Booking &amp; Pickup</button>
+                <button type="button" data-faqcat="safety-weather" class="faq-tab text-[#86868b] hover:text-white font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full bg-[#111216] hairline-dark transition">Safety &amp; Weather</button>
+                <button type="button" data-faqcat="gear-fitness" class="faq-tab text-[#86868b] hover:text-white font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full bg-[#111216] hairline-dark transition">Gear &amp; Fitness</button>
+                <button type="button" data-faqcat="policies" class="faq-tab text-[#86868b] hover:text-white font-medium text-xs sm:text-sm px-5 py-2.5 rounded-full bg-[#111216] hairline-dark transition">Policies</button>
+            </div>
+            <div id="faq-container" class="space-y-4"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="bg-white text-[#1d1d1f] border-t border-black/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8 space-y-2.5 text-xs text-[#6e6e73] border-b border-black/10">
+            <p>1. Pickup &amp; Reporting: Dehradun Railway Station at 6:30 AM (detailed inside each destination's Day-by-Day Itinerary modal and fixed batch schedule).</p>
+            <p>2. Founder: <strong class="font-semibold text-[#1d1d1f]">Sanoj Rana</strong> &bull; Phone / WhatsApp: <a href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20inquire%20about%20Himalayan%20Snow%20Horizon." target="_top" rel="noopener noreferrer" data-wa-message="Hello Sanoj Rana, I would like to inquire about Himalayan Snow Horizon." onclick="return openWhatsAppDirect(this.dataset.waMessage)" class="text-[#1d1d1f] underline hover:text-[#0071e3] transition">+91 7579264714</a> &bull; Email: <a href="mailto:himalayansnowhorizon2026@gmail.com" class="text-[#1d1d1f] underline hover:text-[#0071e3] transition break-all">himalayansnowhorizon2026@gmail.com</a>.</p>
+        </div>
+        <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-9 pb-10 border-b border-black/10 text-xs sm:text-sm">
+                <div><h3 class="font-semibold text-[#1d1d1f] mb-3.5">Destinations (60)</h3><ul class="space-y-2.5 text-[#6e6e73]"><li><a href="#destinations" onclick="jumpToRegion('uttarakhand')" class="hover:text-[#1d1d1f] transition">Uttarakhand (36)</a></li><li><a href="#destinations" onclick="jumpToRegion('himachal')" class="hover:text-[#1d1d1f] transition">Himachal Pradesh (24)</a></li><li><a href="#destinations" onclick="jumpToSeason('Winter')" class="hover:text-[#1d1d1f] transition">Winter &amp; Spring Routes</a></li><li><a href="#destinations" onclick="jumpToSeason('Monsoon')" class="hover:text-[#1d1d1f] transition">Monsoon &amp; Autumn Routes</a></li></ul></div>
+                <div><h3 class="font-semibold text-[#1d1d1f] mb-3.5">Operations</h3><ul class="space-y-2.5 text-[#6e6e73]"><li><a href="#camps" class="hover:text-[#1d1d1f] transition">Summit Gallery</a></li><li><a href="#batches" class="hover:text-[#1d1d1f] transition">Upcoming Batches</a></li><li><a href="#reviews" class="hover:text-[#1d1d1f] transition">Trekker Reviews</a></li><li><a href="#logistics" class="hover:text-[#1d1d1f] transition">Precision Logistics</a></li><li><a href="#checklist" class="hover:text-[#1d1d1f] transition">Gear Checklist</a></li></ul></div>
+                <div><h3 class="font-semibold text-[#1d1d1f] mb-3.5">Policies</h3><ul class="space-y-2.5 text-[#6e6e73]"><li><button type="button" onclick="openPolicyModal('terms')" class="hover:text-[#1d1d1f] transition text-left">Terms &amp; Conditions</button></li><li><button type="button" onclick="openPolicyModal('privacy')" class="hover:text-[#1d1d1f] transition text-left">Privacy Policy</button></li><li><button type="button" onclick="openPolicyModal('cancellation')" class="hover:text-[#1d1d1f] transition text-left">Cancellation &amp; Refund</button></li><li><a href="#callback-section" class="hover:text-[#1d1d1f] transition">Request Callback</a></li></ul></div>
+                <div><h3 class="font-semibold text-[#1d1d1f] mb-3.5">Contact &amp; Founder</h3><ul class="space-y-2.5 text-[#6e6e73]"><li class="font-semibold text-[#1d1d1f]">Founder: Sanoj Rana</li><li><a href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20inquire%20about%20Himalayan%20Snow%20Horizon." target="_top" rel="noopener noreferrer" data-wa-message="Hello Sanoj Rana, I would like to inquire about Himalayan Snow Horizon." onclick="return openWhatsAppDirect(this.dataset.waMessage)" class="hover:text-[#1d1d1f] transition">+91 7579264714</a></li><li><a href="mailto:himalayansnowhorizon2026@gmail.com" class="hover:text-[#1d1d1f] transition break-all">himalayansnowhorizon2026<br class="sm:hidden">@gmail.com</a></li><li>Dehradun Railway Station</li></ul></div>
+            </div>
+            <div class="py-8 border-b border-black/10">
+                <h3 class="text-base font-semibold text-[#1d1d1f]">Follow &amp; Connect with Himalayan Snow Horizon</h3>
+                <p class="text-xs sm:text-sm text-[#6e6e73] mt-1 mb-5">Trail updates, seasonal route dispatches, and mountain preparation.</p>
+                <div class="flex flex-wrap gap-3">
+                    <a id="footer-wa-btn" href="https://wa.me/917579264714?text=Hello%20Sanoj%20Rana%2C%20I%20would%20like%20to%20connect%20with%20Himalayan%20Snow%20Horizon." target="_top" rel="noopener noreferrer" data-wa-message="Hello Sanoj Rana, I would like to connect with Himalayan Snow Horizon." onclick="return openWhatsAppDirect(this.dataset.waMessage)" class="bg-white hover:bg-[#f5f5f7] text-[#1d1d1f] border border-black/10 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full transition inline-flex items-center gap-2 shadow-sm"><i class="fa-brands fa-whatsapp text-[#1d1d1f] text-base"></i><span>WhatsApp</span></a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-[#f5f5f7] text-[#1d1d1f] border border-black/10 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full transition inline-flex items-center gap-2 shadow-sm"><i class="fa-brands fa-instagram text-[#1d1d1f] text-base"></i><span>Follow Instagram</span></a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-[#f5f5f7] text-[#1d1d1f] border border-black/10 text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full transition inline-flex items-center gap-2 shadow-sm"><i class="fa-brands fa-facebook-f text-[#1d1d1f] text-sm"></i><span>Follow Facebook</span></a>
+                </div>
+            </div>
+            <div class="pt-7 space-y-2.5 text-xs text-[#6e6e73]"><p>Copyright &copy; 2026 Himalayan Snow Horizon. Founded by Sanoj Rana. All rights reserved.</p><p class="font-medium text-[#1d1d1f]">Mountain travel is subject to weather &amp; forest permit conditions.</p></div>
+        </footer>
+    </div>
+
+    <!-- Itinerary Modal -->
+    <div id="itinerary-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-3 sm:p-4 overflow-y-auto" role="dialog" aria-modal="true">
+        <div class="bg-[#111216] text-white hairline-dark rounded-[28px] max-w-xl w-full max-h-[92vh] overflow-hidden flex flex-col shadow-2xl my-auto">
+            <div class="bg-[#0a0a0c] text-white px-6 py-5 flex items-start justify-between gap-4 shrink-0 border-b border-white/10">
+                <div><div class="flex flex-wrap items-center gap-2.5 mb-2"><span id="modal-state-badge" class="bg-[#0071e3] text-white text-[10px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full"></span><span id="modal-base-label" class="text-xs font-medium text-[#a1a1a6]"></span></div><h3 id="modal-title" class="text-2xl sm:text-3xl font-bold text-white tracking-tight"></h3></div>
+                <button id="close-itinerary-modal" type="button" aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center shrink-0 transition"><i class="fa-solid fa-xmark text-sm"></i></button>
+            </div>
+            <div class="p-6 overflow-y-auto space-y-5 flex-1">
+                <div class="bg-[#181a20] hairline-dark rounded-2xl p-4 grid grid-cols-3 divide-x divide-white/10 text-center">
+                    <div class="px-2"><span class="text-[11px] text-[#86868b] block">Duration</span><span id="modal-duration-box" class="text-xs sm:text-sm font-semibold text-white mt-1 block"></span></div>
+                    <div class="px-2"><span class="text-[11px] text-[#86868b] block">Altitude / Type</span><span id="modal-altitude-box" class="text-xs sm:text-sm font-semibold text-white mt-1 block"></span></div>
+                    <div class="px-2"><span class="text-[11px] text-[#86868b] block">Starting Price</span><span id="modal-price" class="text-sm sm:text-base font-bold text-[#2997ff] mt-1 block"></span></div>
+                </div>
+                <div><div class="text-xs font-semibold uppercase tracking-[0.14em] text-[#2997ff] mb-1.5">OVERVIEW &amp; HIGHLIGHT</div><p id="modal-overview" class="text-xs sm:text-sm text-[#d1d1d6] leading-relaxed"></p><div class="mt-3 bg-[#181a20] hairline-dark rounded-2xl px-4 py-3 flex items-start gap-2.5"><i class="fa-solid fa-mountain text-[#2997ff] text-xs mt-1 shrink-0"></i><p id="modal-highlight-box" class="text-xs font-medium text-white leading-relaxed"></p></div></div>
+                <div><div class="flex items-center gap-2 text-sm sm:text-base font-semibold text-white mb-3"><i class="fa-solid fa-route text-[#2997ff] text-sm"></i><span>Day-by-Day Itinerary</span></div><div id="modal-days" class="space-y-3"></div></div>
+            </div>
+            <div class="p-4 sm:p-5 bg-[#0a0a0c] border-t border-white/10 space-y-2.5 shrink-0">
+                <a id="modal-wa-btn" href="https://wa.me/917579264714" target="_top" rel="noopener noreferrer" class="w-full bg-[#0071e3] hover:bg-[#0077ed] text-white font-medium text-sm py-3.5 px-6 rounded-full transition flex items-center justify-center gap-2"><i class="fa-brands fa-whatsapp text-base"></i><span>Book Package on WhatsApp</span></a>
+                <button id="modal-callback-btn" type="button" class="w-full bg-white/[0.08] hover:bg-white/[0.14] text-white font-medium text-sm py-3.5 px-6 rounded-full transition">Request Callback</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Policy Modal -->
+    <div id="policy-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+        <div class="bg-[#111216] text-white hairline-dark rounded-[28px] max-w-lg w-full p-6 sm:p-7 shadow-2xl">
+            <div class="flex items-center justify-between gap-4 pb-4 border-b border-white/10"><h3 id="policy-title" class="text-xl font-bold text-white"></h3><button id="close-policy-modal" type="button" aria-label="Close modal" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition"><i class="fa-solid fa-xmark text-xs"></i></button></div>
+            <div id="policy-body" class="mt-4 space-y-3 text-xs sm:text-sm text-[#d1d1d6] leading-relaxed"></div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
